@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="[https://imagetourl.cloud/9mwynhxz71fj.jpg](https://raw.githubusercontent.com/jhongonzalezs/jhongonzalezs/main/assets/image_ab08bf64.jpg)" alt="Jhon Jairo Gonzalez" width="100%" style="border-radius: 10px;" />
+  <img src="https://github.com/jhongonzalezs/jhongonzalezs/blob/main/assets/image_ab08bf64.jpg?raw=true" alt="Jhon Jairo Gonzalez" width="100%" style="border-radius: 10px;" />
   
   <h1>¡Hola! Soy Jhon Gonzalez 👋</h1>
   <p><b>Ingeniero de Sistemas | Desarrollador Full Stack</b></p>
